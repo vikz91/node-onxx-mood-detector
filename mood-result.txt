@@ -1,0 +1,3 @@
+happy.png: happy (confidence: 3.6060)
+sad.png: surprise (confidence: 3.3019)
+angry.png: disgust (confidence: 8.2685)
